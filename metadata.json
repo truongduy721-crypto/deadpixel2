@@ -1,0 +1,6 @@
+{
+  "name": "DEAD PIXEL",
+  "description": "Retro top-down pixel art zombie survival shooter with horde waves, bosses, weapons, mobile controls, and co-op multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

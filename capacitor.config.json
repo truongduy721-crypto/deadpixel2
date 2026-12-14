@@ -1,0 +1,12 @@
+{
+  "appId": "com.deadpixel.shooter",
+  "appName": "DEAD PIXEL",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#0f1115",
+    "allowMixedContent": true
+  }
+}
